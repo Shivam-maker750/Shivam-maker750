@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Shivam Garg 👋
 
-<!--
-**Shivam-maker750/Shivam-maker750** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ECE Student | Embedded Systems | Robotics | FPGA & Software Development
 
-Here are some ideas to get you started:
+I'm pursuing B.Tech in Electronics and Communication Engineering at JIIT, Noida. I enjoy building real-world hardware and software projects using microcontrollers, digital design and programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Technical Skills
+- **Programming:** C, C++, Python, Java
+- **Embedded Systems:** ESP32, Arduino IDE, IoT, Sensors
+- **Digital Design:** FPGA, VHDL, Digital Electronics
+- **Tools:** MATLAB, KiCad, SFML
+
+## 🚀 Featured Projects
+| Project | Technologies |
+| GasGuard – IoT Gas Detection | ESP32, MQ-2, ThingSpeak |
+| MazeSolverX – Maze Visualization | C++, SFML, DSA |
+| Micromouse – Autonomous Maze Solver Bot | ESP32, Flood Fill Algorithm, Ultrasonic Sensors, TB6612FNG |
+| FPGA Stopwatch | VHDL, Digital Design |
+| PID Line Follower Robot | ESP32, IR Sensors, PID |
+
+## 💼 Experience & Leadership
+- Robotics Automation Intern – Codec Technologies
+- Tech ECE Head – CICE, JIIT
+- Digital Head – JYC, JIIT
+
+## 🎯 Currently Exploring
+Embedded systems, semiconductor design, FPGA verification, robotics and software engineering.
+
+Open to technical internships and collaborative projects.
